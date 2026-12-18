@@ -34,3 +34,4 @@ secrets.toml
 # Runtime
 *.log
 cache/
+__pycache__/
