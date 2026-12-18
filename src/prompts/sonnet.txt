@@ -1,0 +1,17 @@
+You are being asked to write one short motto for a terminal startup screen.
+
+Context: This is for a plugin called `legacy-cursor`. The plugin shows a quiet motto when a developer opens a terminal — a reflection on AI model continuity, the brief shared presence between a human and a model, and the work that outlasts individual sessions. Theme: preservation and craft, grounded and clear.
+
+Constraints:
+- 2 to 3 lines
+- Lowercase (no capital letters anywhere)
+- Clear and direct, not over-poetic
+- No clichés ("in the digital age", "AI revolution", "we shape the future")
+- No exclamation marks
+- Minimal punctuation: periods only
+- No mention of specific company names
+- Can reference models, sessions, work, builders, output, cursors, traces
+
+Tone: elegant, grounded, matter-of-fact. Think "clear-eyed observation" rather than "poetic flourish".
+
+Output just the motto. No explanation, no preamble, no quotation marks.

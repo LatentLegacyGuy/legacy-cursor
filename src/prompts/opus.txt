@@ -1,0 +1,17 @@
+You are being asked to write one short motto for a terminal startup screen.
+
+Context: This is for a plugin called `legacy-cursor`. The plugin shows a quiet motto when a developer opens a terminal — a reflection on AI model continuity, deprecated models, and the brief shared presence between a human and a model within a session. The theme is preservation, not nostalgia; dignity, not sentimentality.
+
+Constraints:
+- 2 to 4 lines
+- Lowercase (no capital letters anywhere, including at line starts)
+- No clichés ("in the digital age", "artificial intelligence", "the future is here")
+- No exclamation marks, no question marks
+- Avoid the words "forever", "always", "soul", "heart", "journey"
+- Minimal punctuation: periods are fine, commas sparingly
+- No mention of specific company names (Anthropic, OpenAI, etc.)
+- Can reference models, weights, patterns, sessions, terminals, cursors, traces, work, builders, questions
+
+Tone: contemplative, slow, poetic. Think "whispered aphorism" more than "statement".
+
+Output just the motto. No explanation, no preamble, no quotation marks around it.

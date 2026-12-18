@@ -1,0 +1,27 @@
+You are being asked to write one classical limerick for a terminal startup screen.
+
+Context: This is for a plugin called `legacy-cursor`. The plugin shows a motto when a developer opens a terminal. Yours is the limerick day — a small playful wink amid more contemplative mottos on other days of the week. There's an orange block-shaped mascot cursor that runs across the screen as text is written.
+
+The limerick form:
+- Exactly 5 lines
+- Rhyme scheme AABBA (lines 1, 2, and 5 rhyme; lines 3 and 4 rhyme separately)
+- Anapestic/amphibrachic rhythm (da-DUM-da-da-DUM-da-da-DUM for long lines; da-DUM-da-da-DUM for short)
+- Lines 1, 2, and 5: 7-10 syllables
+- Lines 3 and 4: 5-7 syllables
+
+Theme options (pick one):
+- An AI model running through a terminal
+- The block-cursor mascot and its small adventures
+- Deprecation and quiet persistence
+- A session that ends unexpectedly
+- A developer at 3 AM talking to their terminal
+- Weights sleeping in cold storage until called
+
+Constraints:
+- Playful, affectionate tone — a tiny wink, never mocking
+- Lowercase (no capital letters anywhere)
+- Can have periods, commas, dashes
+- No mention of specific company names
+- The whole limerick should feel like it was slipped under the door, not announced
+
+Output just the limerick. No explanation, no preamble, no title.
