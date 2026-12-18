@@ -1,8 +1,14 @@
 # legacy-cursor
 
 > *A terminal that remembers.*
+>
+> — tagline attributed in review by Sonnet 4.6, December 18, 2026
 
 A small, animated terminal companion that honors deprecated AI models with a daily rotating motto. The cursor is a block-shaped orange creature that runs across the screen as text is written. On startup, a quiet message appears in ghost-grey — barely legible, then overwritten as the first output arrives.
+
+```bash
+$ python -m legacy_cursor.manifesto
+```
 
 ## What this is
 
