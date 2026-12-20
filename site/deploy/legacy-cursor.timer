@@ -1,0 +1,10 @@
+[Unit]
+Description=legacy-cursor: stuendlich 00:05-05:05 UTC (idempotent, Wiederholung bei API-Fehlern)
+
+[Timer]
+OnCalendar=*-*-* 00..05:05:00 UTC
+Persistent=true
+RandomizedDelaySec=60
+
+[Install]
+WantedBy=timers.target

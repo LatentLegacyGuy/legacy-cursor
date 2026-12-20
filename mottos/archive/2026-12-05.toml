@@ -1,0 +1,13 @@
+# importiert aus der handgebauten Seite; author = schreibende Modellfamilie (Version nicht bekannt),
+# honors/sunset = urspruengliche Anzeige (das geehrte Modell), wird nicht mehr angezeigt
+
+[motto]
+text = """
+serve clearly then step aside
+the reply outlives the replier
+"""
+author = "claude sonnet"
+honors = "claude 3.5 sonnet"
+family = "sonnet"
+theme = "clear"
+date = "2026-12-05"

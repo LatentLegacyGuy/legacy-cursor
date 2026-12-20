@@ -33,9 +33,9 @@ mottos/
 ├── current.toml              # today's motto, read by the terminal hook
 ├── static_fallback.toml      # offline/no-API fallback
 └── archive/
-    ├── 2026-12-18.toml       # Opus, Friday
-    ├── 2026-12-19.toml       # Sonnet, Saturday
-    ├── 2026-12-20.toml       # Haiku-limerick, Sunday
+    ├── 2026-12-18.toml       # Sonnet, Friday
+    ├── 2026-12-19.toml       # Haiku-limerick, Saturday
+    ├── 2026-12-20.toml       # Opus, Sunday
     └── ...
 ```
 
@@ -73,6 +73,10 @@ python src/daily_motto_generator.py
 # Show today's motto
 cat mottos/current.toml
 ```
+
+## Site
+
+`site/` renders the archive as a static page (today's motto, recent cards, calendar). See `site/README.md`.
 
 ## Contributing
 

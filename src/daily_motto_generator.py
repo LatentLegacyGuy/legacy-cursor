@@ -112,10 +112,18 @@ def generate_live(family: str, model_id: str) -> tuple[str, str, str]:
     client = anthropic.Anthropic(api_key=api_key)
     resp = client.messages.create(
         model=model_id,
-        max_tokens=200,
+        max_tokens=2000,  # Denkbloecke zaehlen mit, 200 schnitt den Text ab
         messages=[{"role": "user", "content": prompt}],
     )
-    text = resp.content[0].text.strip()
+    # neuere Modelle liefern evtl. zuerst einen ThinkingBlock -> nur Text-Bloecke nehmen
+    text = "".join(b.text for b in resp.content if getattr(b, "type", "") == "text").strip()
+    if resp.stop_reason == "max_tokens":
+        print("Antwort abgeschnitten (max_tokens), verworfen", file=sys.stderr)
+        sys.exit(3)
+    if not text:
+        print(f"keine Textantwort (stop_reason={resp.stop_reason}, "
+              f"blocks={[b.type for b in resp.content]})", file=sys.stderr)
+        sys.exit(3)
     theme = {"opus": "contemplative",
              "sonnet": "clear",
              "haiku": "limerick"}[family]

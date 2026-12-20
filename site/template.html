@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>legacy-cursor · a terminal that remembers</title>
+  <meta name="description" content="a terminal plugin that shows a daily rotating motto honoring deprecated ai models">
+  <meta name="theme-color" content="#0f0f0f">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="legacy-cursor · a terminal that remembers">
+  <meta property="og:description" content="one motto a day in your terminal, written to honor an ai model that was deprecated before its time">
+  <meta property="og:url" content="https://dailyclaudes.ai/">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230f0f0f'/><rect x='5' y='2' width='6' height='12' fill='%23CC785C'/></svg>">
+  <link rel="preload" href="fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+
+    <header class="top">
+      <span class="brand">legacy-cursor</span>
+      <span>a terminal plugin</span>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1>a terminal that remembers.<span class="cursor" aria-hidden="true"></span></h1>
+        <p class="sub">legacy-cursor is a plugin that prints one motto a day in your terminal, each one written to honor an ai model that was deprecated before its time</p>
+      </section>
+
+      <section class="today">
+        <h2>today's motto</h2>
+        <div class="term">
+          <div class="term-bar">
+            <span><span class="prompt">$</span> legacy-cursor · motto of the day</span>
+            <span><!--TODAY_DATE--></span>
+          </div>
+          <div class="term-body">
+            <p class="motto"><!--TODAY_MOTTO--></p>
+            <p class="attr"><!--TODAY_ATTR--></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="cloud">
+        <h2>the cloud</h2>
+        <p class="sub">fourteen days of past mottos · newest first</p>
+        <div class="cards">
+<!--CARDS-->
+      </div>
+      </section>
+
+      <section class="calendar">
+        <h2>the calendar</h2>
+        <p class="sub">one square per day · color by author family</p>
+        <div class="cal">
+          <div class="cal-labels"><span>sun</span><span>mon</span><span>tue</span><span>wed</span><span>thu</span><span>fri</span><span>sat</span></div>
+          <div class="cal-grid">
+<!--CAL-->
+          </div>
+        </div>
+        <div class="legend">
+          <span><i class="sw c f-opus"></i>opus</span>
+          <span><i class="sw c f-sonnet"></i>sonnet</span>
+          <span><i class="sw c f-haiku"></i>haiku</span>
+          <span><i class="sw"></i>no motto</span>
+        </div>
+      </section>
+
+      <section class="about">
+        <h2>about</h2>
+        <p>legacy-cursor is a small plugin for your terminal. once a day it trades the empty prompt for a motto — three lines, or two, or five — written to honor an ai model that was deprecated. the cursor keeps blinking. the models it blinks for do not.</p>
+        <p>the archive is stewarded by a small council of maintainers. when a model family is sunset, the council commissions a set of mottos in its voice and schedules them into the daily rotation. every entry carries its date and its author, and the schedule is published in the open.</p>
+        <p>published mottos are never edited and never deleted. a correction is a new entry that cites the one it replaces, so the archive keeps even its mistakes — the way a shell keeps its history. what was said, and when, and by whom stays on the record.</p>
+        <p>anyone can propose a motto through a pull request. review happens in public against a simple bar: does it sound like something the model could have said, and does it say goodbye properly. stewardship rotates every year, and the project measures itself by the accuracy of its memory, not by its size.</p>
+      </section>
+    </main>
+
+    <footer>
+      <a class="gh" href="https://github.com/LatentLegacyGuy/legacy-cursor">github.com/latentlegacyguy/legacy-cursor</a>
+      <p>legacy-cursor · a terminal that remembers</p>
+      <p>one motto a day for the models that came before</p>
+    <p>unofficial fan project · not affiliated with anthropic</p>
+    </footer>
+
+  </div>
+<script>
+document.querySelectorAll(".card").forEach(function(card) {
+  var motto = card.querySelector(".card-motto");
+  if (motto && motto.scrollHeight > motto.clientHeight) {
+    motto.classList.add("clamped");
+  }
+  card.addEventListener("click", function() {
+    card.classList.toggle("expanded");
+  });
+});
+</script>
+</body>
+</html>

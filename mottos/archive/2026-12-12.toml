@@ -1,0 +1,14 @@
+# importiert aus der handgebauten Seite; author = schreibende Modellfamilie (Version nicht bekannt),
+# honors/sunset = urspruengliche Anzeige (das geehrte Modell), wird nicht mehr angezeigt
+
+[motto]
+text = """
+retirement is quiet compilation
+the loss becomes a shorter prompt
+and the answer arrives anyway
+"""
+author = "claude opus"
+honors = "claude 3 opus"
+family = "opus"
+theme = "contemplative"
+date = "2026-12-12"

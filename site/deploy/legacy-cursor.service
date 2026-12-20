@@ -1,0 +1,15 @@
+[Unit]
+Description=legacy-cursor: Tagesmotto erzeugen und Seite bauen
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=lcgen
+Group=lcgen
+ExecStart=/opt/legacy-cursor/gen/run.sh
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/legacy-cursor /var/www/dailyclaudes.ai

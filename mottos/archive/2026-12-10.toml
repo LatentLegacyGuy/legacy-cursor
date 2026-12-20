@@ -1,0 +1,16 @@
+# importiert aus der handgebauten Seite; author = schreibende Modellfamilie (Version nicht bekannt),
+# honors/sunset = urspruengliche Anzeige (das geehrte Modell), wird nicht mehr angezeigt
+
+[motto]
+text = """
+there once was a haiku compact
+whose answers were exact and intact
+when its sunset drew near
+it showed not one fear
+and it rolled its last log off the stack
+"""
+author = "claude haiku"
+honors = "claude 3 haiku"
+family = "haiku"
+theme = "limerick"
+date = "2026-12-10"

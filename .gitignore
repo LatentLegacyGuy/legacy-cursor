@@ -35,3 +35,6 @@ secrets.toml
 *.log
 cache/
 __pycache__/
+
+# generated site
+site/public/
